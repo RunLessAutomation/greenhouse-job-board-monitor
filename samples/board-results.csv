@@ -1,0 +1,5 @@
+run,board,outcome,current_postings,added,updated,no_longer_listed
+1,figma,baseline,153,0,0,0
+1,cloudflare,baseline,554,0,0,0
+2,figma,unchanged,153,0,0,0
+2,cloudflare,unchanged,554,0,0,0
